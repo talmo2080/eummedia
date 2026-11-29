@@ -133,26 +133,19 @@ export default function Header() {
         }}>
           {/* 로고 + 제호 */}
           <Link to="/" style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: 11 }}>
-            {/* 로고 박스 — 네이비 테두리 2.5px + 우하단 빨강 납작 막대 */}
-            <div style={{
-              position: "relative",
-              width: 44, height: 44,
-              border: `2.5px solid ${NAVY}`,
-              borderRadius: 3,
-              padding: 3, boxSizing: "border-box",
-              background: "#fff",
-              flexShrink: 0,
-            }}>
-              <img src="/logo.png" alt="이음미디어 로고"
-                style={{ width: "100%", height: "100%", objectFit: "contain", display: "block" }} />
-              {/* 시안 ::after — 납작한 가로 막대 */}
-              <div style={{
-                position: "absolute",
-                right: 5, bottom: 5,
-                width: 9, height: 2.5,
-                background: RED,
-              }} />
-            </div>
+            {/* 3D WebP 로고 — 세연 요청 2026-11-29: 기존 /logo.png(1MB) 교체.
+                · 네모 테두리·우하단 빨강 막대는 제거 (세연 확정)
+                · srcset: 68=2x, 102=3x. sizes는 고정 34px
+                · width/height 지정 — 레이아웃 시프트 방지(CLS)
+                · alt는 유지 */}
+            <img
+              src="/logo-68.webp"
+              srcSet="/logo-68.webp 2x, /logo-102.webp 3x"
+              alt="이음미디어 로고"
+              width={34}
+              height={34}
+              style={{ display: "block", flexShrink: 0 }}
+            />
             <div>
               <div style={{
                 fontFamily: "'Noto Sans KR', sans-serif",

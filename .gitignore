@@ -48,3 +48,7 @@ tools/tg-check.mjs
 # 세션 산출물 (다른 프로젝트 파일 · 저장소에 포함하지 않음)
 .codex-tools/
 output/
+
+# 디자인 원본 (SVG, Blender 파일, 렌더링 스크립트·결과 — 공개 리포 제외)
+#  · 세연 요청 2026-11-29: design/logo-3d/ 는 로컬·구글드라이브 사본으로만 보관
+design/logo-3d/
