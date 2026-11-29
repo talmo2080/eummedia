@@ -53,10 +53,14 @@ export default function Footer() {
 
           {/* [A] 로고 영역 (좌측) */}
           <div>
-            <img src="/logo.png" alt="이음미디어 로고" style={{
-              height: 64, width: 'auto', objectFit: 'contain',
-              display: 'block', marginBottom: 16,
-            }} />
+            {/* 3D WebP 로고 — 세연 요청 2026-11-29. /logo.png (1MB)에서 교체. */}
+            <img
+              src="/logo-192.webp"
+              alt="이음미디어 로고"
+              width={64}
+              height={64}
+              style={{ objectFit: 'contain', display: 'block', marginBottom: 16 }}
+            />
             <div style={{
               color: GOLD, fontSize: 22, fontWeight: 700,
               fontFamily: "'Noto Serif KR', serif",

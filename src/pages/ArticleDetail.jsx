@@ -1464,7 +1464,7 @@ export default function ArticleDetail() {
           </div>
 
           <div style={{ background:"#0d2d52", padding:"24px", textAlign:"center" }}>
-            <img src="/logo.png" alt="이음미디어" style={{ height:"44px", display:"block", margin:"0 auto 12px" }} />
+            <img src="/logo-96.webp" alt="이음미디어" width={44} height={44} style={{ display:"block", margin:"0 auto 12px" }} />
             <div style={{ fontFamily:"serif", fontSize:"16px", fontWeight:"700", color:"white", marginBottom:"6px" }}>
               이<span style={{ color:"#f0a882" }}>음</span>미디어 구독
             </div>
